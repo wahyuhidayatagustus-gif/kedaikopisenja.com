@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kedai Kopi Senja</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #fdf6f0;
+      color: #333;
+    }
+    header {
+      background: #4b2e2e;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background: #6d4c41;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .hero {
+      background: url('https://images.unsplash.com/photo-1509042239860-f550ce710b93') no-repeat center center/cover;
+      height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.7);
+      font-size: 2.5em;
+      font-weight: bold;
+    }
+    .content {
+      padding: 40px;
+      text-align: center;
+    }
+    .menu {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      overflow: hidden;
+    }
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+    .card h3 {
+      margin: 15px 0 5px;
+    }
+    .card p {
+      padding: 0 15px 15px;
+      font-size: 14px;
+      color: #666;
+    }
+    form {
+      max-width: 400px;
+      margin: 0 auto;
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      text-align: left;
+    }
+    form label {
+      display: block;
+      margin: 10px 0 5px;
+      font-weight: bold;
+    }
+    form input, form select {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    form button {
+      width: 100%;
+      background: #6d4c41;
+      color: white;
+      border: none;
+      padding: 12px;
+      font-size: 16px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    form button:hover {
+      background: #4b2e2e;
+    }
+    .notification {
+      display: none;
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      background: #4caf50;
+      color: white;
+      padding: 15px 20px;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      animation: fadeInOut 3s ease;
+      z-index: 1000;
+    }
+    @keyframes fadeInOut {
+      0% {opacity: 0; transform: translateY(-20px);}
+      10% {opacity: 1; transform: translateY(0);}
+      90% {opacity: 1; transform: translateY(0);}
+      100% {opacity: 0; transform: translateY(-20px);}
+    }
+    footer {
+      background: #4b2e2e;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Kedai Kopi Senja</h1>
+    <p>Tempat terbaik menikmati kopi dan suasana sore</p>
+  </header>
+
+  <nav>
+    <a href="#home">Beranda</a>
+    <a href="#menu">Menu</a>
+    <a href="#about">Tentang</a>
+    <a href="#kontak">Kontak</a>
+    <a href="#order">Pesan</a>
+  </nav>
+
+  <section class="hero" id="home">
+    Selamat Datang di Kedai Kopi Senja
+  </section>
+
+  <section class="content" id="menu">
+    <h2>Menu Favorit</h2>
+    <div class="menu">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348" alt="Kopi Hitam">
+        <h3>Kopi Hitam</h3>
+        <p>Aroma kuat, rasa mendalam. Cocok untuk penikmat sejati.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93" alt="Cappuccino">
+        <h3>Cappuccino</h3>
+        <p>Perpaduan espresso, susu, dan foam lembut.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1521305916504-4a1121188589" alt="Latte">
+        <h3>Latte</h3>
+        <p>Kopi susu dengan cita rasa halus dan creamy.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="content" id="about">
+    <h2>Tentang Kami</h2>
+    <p>
+      Kedai Kopi Senja hadir untuk menemani waktu sore Anda dengan secangkir kopi hangat, 
+      suasana nyaman, dan pelayanan ramah. Tempat ideal untuk bersantai, berdiskusi, atau bekerja.
+    </p>
+  </section>
+
+  <section class="content" id="kontak">
+    <h2>Kontak</h2>
+    <p>Email: info@kedaikopisenja.com</p>
+    <p>Instagram: @kedaikopisenja</p>
+    <p>Alamat: Jl. Kenangan No. 45, Surabaya</p>
+  </section>
+
+  <section class="content" id="order">
+    <h2>Pesan Online</h2>
+    <form id="orderForm">
+      <label for="nama">Nama Lengkap</label>
+      <input type="text" id="nama" required>
+
+      <label for="kopi">Pilih Kopi</label>
+      <select id="kopi" required>
+        <option value="Kopi Hitam">Kopi Hitam</option>
+        <option value="Cappuccino">Cappuccino</option>
+        <option value="Latte">Latte</option>
+      </select>
+
+      <label for="jumlah">Jumlah</label>
+      <input type="number" id="jumlah" min="1" value="1" required>
+
+      <label for="metode">Metode Pengiriman</label>
+      <select id="metode" required>
+        <option value="Ambil di Kedai">Ambil di Kedai</option>
+        <option value="Delivery">Delivery</option>
+      </select>
+
+      <label for="kontak">Nomor WhatsApp</label>
+      <input type="text" id="kontak" placeholder="085816835016" required>
+
+      <button type="submit">Pesan via WhatsApp</button>
+    </form>
+  </section>
+
+  <div class="notification" id="notif">✅ Pesanan berhasil! Mengarahkan ke WhatsApp...</div>
+
+  <footer>
+    <p>&copy; 2025 Kedai Kopi Senja. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById('orderForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      let nama = document.getElementById('nama').value;
+      let kopi = document.getElementById('kopi').value;
+      let jumlah = document.getElementById('jumlah').value;
+      let metode = document.getElementById('metode').value;
+      let kontak = document.getElementById('kontak').value;
+
+      let pesan = `Halo Kedai Kopi Senja,%0ASaya ingin memesan:%0A- Nama: ${nama}%0A- Kopi: ${kopi}%0A- Jumlah: ${jumlah}%0A- Metode: ${metode}%0A- Nomor WA: ${kontak}`;
+
+      let nomorAdmin = "6281234567890"; // ganti dengan nomor WA admin
+      let url = `https://wa.me/${nomorAdmin}?text=${pesan}`;
+
+      // tampilkan notifikasi
+      let notif = document.getElementById('notif');
+      notif.style.display = 'block';
+
+      setTimeout(() => {
+        window.open(url, '_blank');
+        notif.style.display = 'none';
+      }, 2000);
+    });
+  </script>
+</body>
+</html>
